@@ -1,0 +1,28 @@
+{
+  "name": "codealpha_eventregistration",
+  "version": "1.0.0",
+  "description": "EventFlow campus event registration platform for CodeAlpha",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --env-file-if-exists=.env --watch server.js",
+    "test": "node --test",
+    "seed": "node --env-file-if-exists=.env scripts/seed.js",
+    "create-admin": "node --env-file-if-exists=.env scripts/create-admin.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ankit-kumar-develop/CodeAlpha_EventRegistration.git"
+  },
+  "keywords": [],
+  "author": "Ankit Kumar",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ankit-kumar-develop/CodeAlpha_EventRegistration/issues"
+  },
+  "homepage": "https://github.com/Ankit-kumar-develop/CodeAlpha_EventRegistration#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
